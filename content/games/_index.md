@@ -11,35 +11,223 @@ Every cabinet in the arcade is a knockoff from a B-movie studio that never exist
 
 ## Standalone games
 
-Each one has its own address. Several are still betas or alphas, and the box on the shelf says which.
+Each one has its own address. Several are still betas or alphas, and the box on the shelf says which. Click a screenshot to play.
 
-- **[Last Ark](https://ark.yonkcade.com/)** (Species Preservation Protocol). Drop your rescue pod onto 24 doomed alien worlds in a guided planet-to-planet campaign.
-- **[Terraseed](https://planet.yonkcade.com/)** (Hex Planet Builder). Sculpt a barren volcanic core into a thriving living planet, one overlapping hex at a time.
-- **[smite.](https://smite.yonkcade.com/)** (Lowercase-G Deity Defense). Play as a petty lowercase-g deity defending villagers and their turnips from soup-spoon goblins, skeptical cultists, frog-hexing witches, and ogre tax-collectors.
-- **[Hold The Perimeter](https://iron.yonkcade.com/)** (Tactical Defense). Defend critical power plants, substations, and bridges across 10 hand-painted aerial battlefields.
-- **[Atomic Panic '57!](https://atomic.yonkcade.com/)** (1957 Horde-Defense RTS). Hold Main Street against a 1957 Technicolor Martian invasion.
-- **[Territory Wars](https://territory.yonkcade.com/)** (Pro Wrestling Booking & Card Strategy). Book a wrestling promotion across 30 territories and six continents.
-- **[Kaiju: Chain Reaction](https://kaiju.yonkcade.com/)** (Match-Three / Auto-Battler). Match tiles to charge the portal and release your kaiju onto miniature battlefields.
-- **[The Last Warrant](https://dark.yonkcade.com/)** (Ink-Noir Action / Tactics). A dead man in a confessional.
-- **[Rudis](https://rudis.yonkcade.com/)** (3D Gladiator Combat). Thirty fights stand between you and freedom.
-- **[Dungeon Incorporated](https://dungeon.yonkcade.com/)** (Fantasy Security Contractor). Bid on security jobs across three kingdoms, build the dungeon (walls, doors, traps, staff, magic), then watch someone try to beat it, or possess a goblin.
-- **[Record Label Tycoon](https://record.yonkcade.com/)** (Music Label Management). Run an independent record label from 1950 to 2026.
-- **[Tiny Apocalypse](https://tiny-apocalypse.yonkcade.com/)** (Three-Action Chain-Reaction Puzzles). Three actions.
-- **[Starship Shipyards](https://shipyard.yonkcade.com/)** (Ship Engineering & Management). Engineer mission-ready ships, tune experimental hardware and run an orbital workshop.
-- **[Ghost Shift: The Night At The Grand Hotel](https://ghost.yonkcade.com/)** (Program-Then-Run Ghost Puzzler). You are the night shift: a crew of ghosts possessing furniture to guide one oblivious bellhop and his luggage cart to the exit.
-- **[Startup Ops](https://startup.yonkcade.com/)** (Road To Unicorn). Start with an empty office and a founder.
-- **[Dungeon Rotator: The Golden Altar](https://rotator.yonkcade.com/)** (Tile-Placing Dungeon Defense). Rotate and place tiles to build a dungeon, then set traps and monster lairs to stop hero parties reaching the Golden Altar.
-- **[Hero Squad: City Of Legends](https://superhero.yonkcade.com/)** (Superhero Tactics). Recruit the squad.
-- **[Sumo Dojo](https://sumo.yonkcade.com/)** (Sumo Stable Management). Open a sumo stable in Shōwa-era Japan.
-- **[Booking King](https://wrestle.yonkcade.com/)** (Wrestling Card Game). Open packs, build a roster and book a night they will remember.
-- **[Main Street](https://mainstreet.yonkcade.com/)** (Monsters After Dark). A small town.
-- **[Frontier Dungeon](https://frontier-dungeon.yonkcade.com/)** (20-Floor Rpg). Follow the chalk marks into a frontier mine to find Wren’s missing brother.
-- **[Dark Sector](https://sector.yonkcade.com/)** (A Long Campaign). Forty years into a losing war, the enemy goes silent.
-- **[Ballers](https://basketball.yonkcade.com/)** (General Manager). Build a franchise in an original basketball world.
-- **[Deadball](https://deadball.yonkcade.com/)** (A Baseball Almanac). Sixty seasons of baseball before free agency and before the draft.
-- **[Tournament Glory](https://collegeball.yonkcade.com/)** (College Coach). Take over a college basketball program in an original league of 16, 32, 64 or 128 fictional schools.
-- **[Hill 17](https://hill17.yonkcade.com/)** (Wwi Defensive Strategy). Build a connected trench line, wire the approaches and position machine guns, snipers and field guns.
-- **[Hold The Line](https://hold.yonkcade.com/)** (Scavenged Defense Strategy). Build makeshift walls and towers, turn salvaged trucks into mobile gun positions and fortify buildings with crew, weapons and sheet metal.
+### [Last Ark](https://ark.yonkcade.com/)
+
+*Species Preservation Protocol*
+
+[![Last Ark: Rescue 504 Xeno-Species Before Planetary Impact](shots/ark.webp)](https://ark.yonkcade.com/)
+
+Drop your rescue pod onto 24 doomed alien worlds in a guided planet-to-planet campaign.
+
+### [Terraseed](https://planet.yonkcade.com/)
+
+*Hex Planet Builder*
+
+[![Terraseed: Evolve Adaptive Cities & Living Wildlife](shots/terraseed.webp)](https://planet.yonkcade.com/)
+
+Sculpt a barren volcanic core into a thriving living planet, one overlapping hex at a time.
+
+### [smite.](https://smite.yonkcade.com/)
+
+*Lowercase-G Deity Defense*
+
+[![smite.: Super-Conduction In Sunken Turnip Atlantis](shots/smite.webp)](https://smite.yonkcade.com/)
+
+Play as a petty lowercase-g deity defending villagers and their turnips from soup-spoon goblins, skeptical cultists, frog-hexing witches, and ogre tax-collectors.
+
+### [Hold The Perimeter](https://iron.yonkcade.com/)
+
+*Tactical Defense*
+
+[![Hold The Perimeter: Defend The Power Grid & Riverton Perimeter](shots/iron.webp)](https://iron.yonkcade.com/)
+
+Defend critical power plants, substations, and bridges across 10 hand-painted aerial battlefields.
+
+### [Atomic Panic '57!](https://atomic.yonkcade.com/)
+
+*1957 Horde-Defense RTS*
+
+[![Atomic Panic '57!: Hold Main Street With Tesla & Yodel Towers](shots/atomic.webp)](https://atomic.yonkcade.com/)
+
+Hold Main Street against a 1957 Technicolor Martian invasion.
+
+### [Territory Wars](https://territory.yonkcade.com/)
+
+*Pro Wrestling Booking & Card Strategy*
+
+[![Territory Wars: The Booker'S Board](shots/tw.webp)](https://territory.yonkcade.com/)
+
+Book a wrestling promotion across 30 territories and six continents.
+
+### [Kaiju: Chain Reaction](https://kaiju.yonkcade.com/)
+
+*Match-Three / Auto-Battler*
+
+[![Kaiju: Chain Reaction: Turn Cascades Into Battlefield Powers](shots/kaiju.webp)](https://kaiju.yonkcade.com/)
+
+Match tiles to charge the portal and release your kaiju onto miniature battlefields.
+
+### [The Last Warrant](https://dark.yonkcade.com/)
+
+*Ink-Noir Action / Tactics*
+
+[![The Last Warrant: Investigate The Confessional](shots/last-warrant.webp)](https://dark.yonkcade.com/)
+
+A dead man in a confessional.
+
+### [Rudis](https://rudis.yonkcade.com/)
+
+*3D Gladiator Combat*
+
+[![Rudis: Fight For Freedom](shots/rudis.webp)](https://rudis.yonkcade.com/)
+
+Thirty fights stand between you and freedom.
+
+### [Dungeon Incorporated](https://dungeon.yonkcade.com/)
+
+*Fantasy Security Contractor*
+
+[![Dungeon Incorporated: Build The Dungeon](shots/dungeon-inc.webp)](https://dungeon.yonkcade.com/)
+
+Bid on security jobs across three kingdoms, build the dungeon (walls, doors, traps, staff, magic), then watch someone try to beat it, or possess a goblin.
+
+### [Record Label Tycoon](https://record.yonkcade.com/)
+
+*Music Label Management*
+
+[![Record Label Tycoon: Build Your Label](shots/record.webp)](https://record.yonkcade.com/)
+
+Run an independent record label from 1950 to 2026.
+
+### [Tiny Apocalypse](https://tiny-apocalypse.yonkcade.com/)
+
+*Three-Action Chain-Reaction Puzzles*
+
+[![Tiny Apocalypse: Plan Three Actions](shots/tiny-apocalypse.webp)](https://tiny-apocalypse.yonkcade.com/)
+
+Three actions.
+
+### [Starship Shipyards](https://shipyard.yonkcade.com/)
+
+*Ship Engineering & Management*
+
+[![Starship Shipyards: Engineer Mission-Ready Ships](shots/shipyards.webp)](https://shipyard.yonkcade.com/)
+
+Engineer mission-ready ships, tune experimental hardware and run an orbital workshop.
+
+### [Ghost Shift: The Night At The Grand Hotel](https://ghost.yonkcade.com/)
+
+*Program-Then-Run Ghost Puzzler*
+
+[![Ghost Shift: The Night At The Grand Hotel: Call The Lift](shots/ghost.webp)](https://ghost.yonkcade.com/)
+
+You are the night shift: a crew of ghosts possessing furniture to guide one oblivious bellhop and his luggage cart to the exit.
+
+### [Startup Ops](https://startup.yonkcade.com/)
+
+*Road To Unicorn*
+
+[![Startup Ops: Build The Office](shots/startup.webp)](https://startup.yonkcade.com/)
+
+Start with an empty office and a founder.
+
+### [Dungeon Rotator: The Golden Altar](https://rotator.yonkcade.com/)
+
+*Tile-Placing Dungeon Defense*
+
+[![Dungeon Rotator: The Golden Altar: Build The Dungeon](shots/rotator.webp)](https://rotator.yonkcade.com/)
+
+Rotate and place tiles to build a dungeon, then set traps and monster lairs to stop hero parties reaching the Golden Altar.
+
+### [Hero Squad: City Of Legends](https://superhero.yonkcade.com/)
+
+*Superhero Tactics*
+
+[![Hero Squad: City Of Legends: Recruit The Squad](shots/hero.webp)](https://superhero.yonkcade.com/)
+
+Recruit the squad.
+
+### [Sumo Dojo](https://sumo.yonkcade.com/)
+
+*Sumo Stable Management*
+
+[![Sumo Dojo: Build Your House](shots/sumo.webp)](https://sumo.yonkcade.com/)
+
+Open a sumo stable in Shōwa-era Japan.
+
+### [Booking King](https://wrestle.yonkcade.com/)
+
+*Wrestling Card Game*
+
+[![Booking King: Book The Show](shots/booking-king.webp)](https://wrestle.yonkcade.com/)
+
+Open packs, build a roster and book a night they will remember.
+
+### [Main Street](https://mainstreet.yonkcade.com/)
+
+*Monsters After Dark*
+
+[![Main Street: Welcome To Maple Falls](shots/mainstreet.webp)](https://mainstreet.yonkcade.com/)
+
+A small town.
+
+### [Frontier Dungeon](https://frontier-dungeon.yonkcade.com/)
+
+*20-Floor Rpg*
+
+[![Frontier Dungeon: Turn-Based Battles](shots/fd.webp)](https://frontier-dungeon.yonkcade.com/)
+
+Follow the chalk marks into a frontier mine to find Wren’s missing brother.
+
+### [Dark Sector](https://sector.yonkcade.com/)
+
+*A Long Campaign*
+
+[![Dark Sector: Fleet Battles You Can Pause](shots/sector.webp)](https://sector.yonkcade.com/)
+
+Forty years into a losing war, the enemy goes silent.
+
+### [Ballers](https://basketball.yonkcade.com/)
+
+*General Manager*
+
+[![Ballers: Your Front Office](shots/ballers.webp)](https://basketball.yonkcade.com/)
+
+Build a franchise in an original basketball world.
+
+### [Deadball](https://deadball.yonkcade.com/)
+
+*A Baseball Almanac*
+
+[![Deadball: The Kitchen Table](shots/deadball.webp)](https://deadball.yonkcade.com/)
+
+Sixty seasons of baseball before free agency and before the draft.
+
+### [Tournament Glory](https://collegeball.yonkcade.com/)
+
+*College Coach*
+
+[![Tournament Glory: Your Program](shots/tournament-glory.webp)](https://collegeball.yonkcade.com/)
+
+Take over a college basketball program in an original league of 16, 32, 64 or 128 fictional schools.
+
+### [Hill 17](https://hill17.yonkcade.com/)
+
+*Wwi Defensive Strategy*
+
+[![Hill 17: Prepare The Line](shots/hill17.webp)](https://hill17.yonkcade.com/)
+
+Build a connected trench line, wire the approaches and position machine guns, snipers and field guns.
+
+### [Hold The Line](https://hold.yonkcade.com/)
+
+*Scavenged Defense Strategy*
+
+[![Hold The Line: Reconnect Six Worlds](shots/hold.webp)](https://hold.yonkcade.com/)
+
+Build makeshift walls and towers, turn salvaged trucks into mobile gun positions and fortify buildings with crew, weapons and sheet metal.
 
 ## The arcade cabinets
 
