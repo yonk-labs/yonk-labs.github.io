@@ -28,3 +28,4 @@ Keeping it in Postgres means no second system to operate, sync, or back up — t
 ## Links
 
 - [GitHub Repository](https://github.com/yonk-labs/stele)
+- Used in [Plexus](/projects/plexus/), a demo wiring stele (memory with evidence) together with pg-synapse in one Postgres

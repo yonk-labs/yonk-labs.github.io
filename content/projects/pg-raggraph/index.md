@@ -35,3 +35,4 @@ Six tables — documents, chunks, entities, relationships, plus `entity_chunks` 
 
 - [GitHub Repository](https://github.com/yonk-labs/pg-raggraph)
 - Related: [pg-raggraph-rs](https://github.com/yonk-labs/pg-raggraph-rs) (Rust / pgrx performance line)
+- Used in [Plexus](/projects/plexus/), a demo wiring pg-raggraph (time-travel retrieval) together with pg-synapse in one Postgres

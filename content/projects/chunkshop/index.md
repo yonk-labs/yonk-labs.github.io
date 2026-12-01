@@ -63,3 +63,4 @@ chunkshop ingest --config skill-output/bakeoff/ntsb_bakeoff/recommended.yaml
 - [PyPI: chunkshop](https://pypi.org/project/chunkshop/)
 - [crates.io: chunkshop-rs](https://crates.io/crates/chunkshop-rs)
 - License: MIT
+- Used in [Plexus](/projects/plexus/), a demo wiring chunkshop (ingest) together with pg-synapse in one Postgres

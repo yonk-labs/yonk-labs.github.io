@@ -24,6 +24,16 @@
   weight = 50
 
 [[main]]
+  name = "Games"
+  pageRef = "games"
+  weight = 52
+
+[[main]]
+  name = "YONKCADE"
+  url = "https://yonkcade.com"
+  weight = 53
+
+[[main]]
   name = "Humor"
   pageRef = "humor"
   weight = 55
