@@ -22,7 +22,7 @@ The policy lookup is the easy one to explain. pg-raggraph returns the version in
 
 The veto is the fun one. An inline trigger agent checks every refund INSERT against the policy that applied. A 61-day-old charge under a 30-day window fails with the agent's reason as the Postgres error, and the row never exists. A 22-day one goes through.
 
-![A robot clerk stamps REJECTED on a 61 DAYS refund slip that dissolves; the Yonk gives a thumbs up.](inline-1.jpg)
+![A robot clerk stamps REJECTED on a 61 DAYS refund slip that dissolves; Yonk nods approvingly over a coffee.](inline-1.jpg)
 
 My first attempt at that gate failed. The 4B local model fetched the right policy and then botched the date comparison, and let the 61-day refund through. The fix wasn't a better prompt. I moved the arithmetic into the SQL the gate runs, so the model gets `days_since_charge` handed to it and states the comparison. A database is better at subtraction than a 4B model. Who knew.
 

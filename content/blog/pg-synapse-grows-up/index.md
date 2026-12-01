@@ -38,7 +38,7 @@ The app builder is called pg-one. You type "an app that tracks gym visits, with 
 
 "A while" deserves a number. Builds on my reference stack took 21 to 81 seconds, and they don't all finish. Of six I watched, four completed, one hit its turn cap, and one timed out. That's why the builder registers the agent before seeding data, and why there's a Revise button and an Activity page that shows the failures. Apps can run on a schedule, get deleted, or be exposed over MCP so another agent can call one as a tool.
 
-![The Yonk feeds a sticky note into a machine labeled PG-ONE that outputs database tables.](inline-1.jpg)
+![Yonk in a lab coat feeds a sticky note into a machine labeled PG-ONE that outputs database tables.](inline-1.jpg)
 
 ## Runs that outlive your terminal
 
